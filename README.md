@@ -1,8 +1,8 @@
 # Emberfall — Ashes of the Ninth Bell
 
 ![make.fun](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)
-![rank](https://make.fun/badge/IPuDong/best-roguelike-deckbuilder-game-20261212-1600/rank.svg)
-![reward](https://make.fun/badge/IPuDong/best-roguelike-deckbuilder-game-20261212-1600/reward.svg)
+![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/IPuDong/best-roguelike-deckbuilder-game-20261212-1600/rank.svg)
+![reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/IPuDong/best-roguelike-deckbuilder-game-20261212-1600/reward.svg)
 
 A roguelike deckbuilder for the [make.fun bounty](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600).
 
